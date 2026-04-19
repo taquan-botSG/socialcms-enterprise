@@ -1,0 +1,44 @@
+.agency-container { max-width: 1000px; }
+.agency-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.agency-header h2 { margin: 0 0 4px; }
+.agency-header p { margin: 0; color: #868e96; font-size: 13px; }
+.agency-actions { display: flex; gap: 8px; }
+.btn-primary { padding: 9px 18px; background: var(--color-primary,#3b5bdb); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; }
+.btn-back { padding: 8px 14px; background: #f1f3f5; border: 1px solid #dee2e6; border-radius: 8px; cursor: pointer; font-size: 13px; }
+.agency-loading { padding: 40px; text-align: center; color: #868e96; }
+.agency-empty { text-align: center; padding: 60px 20px; color: #868e96; }
+.agency-empty-icon { font-size: 48px; margin-bottom: 12px; }
+.agency-empty h3 { margin: 0 0 8px; color: #212529; }
+.agency-empty p { margin: 0 0 20px; }
+.agency-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.agency-card { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 20px; cursor: pointer; transition: box-shadow .2s; }
+.agency-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+.agency-card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.agency-avatar { width: 44px; height: 44px; background: var(--color-primary,#3b5bdb); color: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; flex-shrink: 0; }
+.agency-name { font-weight: 700; font-size: 15px; }
+.agency-plan { font-size: 11px; font-weight: 700; color: #7950f2; text-transform: uppercase; letter-spacing: 0.5px; }
+.agency-meta { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #495057; margin-bottom: 16px; }
+.agency-meta div { display: flex; align-items: center; gap: 6px; }
+.agency-card-footer { display: flex; gap: 8px; }
+.btn-manage { flex: 1; padding: 7px; background: var(--color-primary,#3b5bdb); color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.btn-delete { padding: 7px 12px; background: #fff5f5; color: #c92a2a; border: 1px solid #ffc9c9; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.agency-stats-row { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+.agency-stat { flex: 1; min-width: 120px; background: #fff; border: 1px solid #dee2e6; border-radius: 10px; padding: 16px; text-align: center; }
+.stat-icon { font-size: 20px; }
+.stat-val { font-size: 22px; font-weight: 700; margin: 4px 0; }
+.stat-label { font-size: 11px; color: #868e96; text-transform: uppercase; }
+.client-table { background: #fff; border: 1px solid #dee2e6; border-radius: 10px; overflow: hidden; }
+.client-table-header { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; padding: 10px 16px; background: #f8f9fa; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #868e96; }
+.client-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; padding: 12px 16px; border-top: 1px solid #f1f3f5; align-items: center; font-size: 13px; }
+.client-info { display: flex; align-items: center; gap: 10px; }
+.client-avatar { width: 32px; height: 32px; background: #e9ecef; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; flex-shrink: 0; }
+.client-name { font-weight: 600; }
+.client-email { font-size: 11px; color: #868e96; }
+.btn-view-client { padding: 5px 10px; background: #f1f3f5; border: 1px solid #dee2e6; border-radius: 5px; cursor: pointer; font-size: 12px; }
+.no-clients { color: #868e96; text-align: center; padding: 40px; }
+.agency-form { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 24px; max-width: 600px; }
+.agency-form h3 { margin: 0 0 20px; }
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-size: 12px; font-weight: 700; color: #495057; margin-bottom: 6px; text-transform: uppercase; }
+.form-field input, .form-field select, .form-field textarea { width: 100%; padding: 8px 12px; border: 1px solid #dee2e6; border-radius: 6px; font-size: 14px; box-sizing: border-box; }
+.form-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }

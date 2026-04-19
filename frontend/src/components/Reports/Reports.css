@@ -1,0 +1,46 @@
+.reports-tool { padding: 0; }
+.reports-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 16px; flex-wrap: wrap; gap: 8px;
+}
+.reports-stats { display: flex; gap: 16px; font-size: 13px; color: #868e96; }
+
+.reports-list { display: flex; flex-direction: column; gap: 10px; }
+.report-card {
+  background: #fff; border: 1.5px solid #dee2e6; border-radius: 10px;
+  padding: 16px; transition: border-color 0.15s;
+}
+.report-card:hover { border-color: #adb5bd; }
+.report-card-header { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.report-card-header h4 { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.report-card-header p { margin: 0; font-size: 12px; color: #868e96; }
+.report-menu { display: flex; gap: 6px; flex-wrap: wrap; }
+.report-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+.report-badge {
+  padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 500;
+  background: #f1f3f5; color: #495057;
+}
+.report-badge.platform { background: #e7f5ff; color: #1971c2; }
+.report-badge.metric { background: #d3f9d8; color: #2b8a3e; }
+.report-badge.schedule { background: #fff3bf; color: #e67700; }
+.report-last-gen { font-size: 11px; color: #adb5bd; }
+
+/* Report Builder Modal */
+.report-builder { max-width: 680px !important; }
+.builder-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.checkbox-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.checkbox-label { display: flex; align-items: center; gap: 5px; font-size: 12px; cursor: pointer; }
+.checkbox-label input { accent-color: #3b5bdb; }
+.metric-category { margin-bottom: 10px; }
+.metric-cat-label { font-size: 11px; font-weight: 600; color: #868e96; text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* Preview Modal */
+.preview-modal { max-width: 90vw !important; width: 800px; }
+.preview-header { margin-bottom: 16px; }
+.preview-header h3 { margin: 0 0 4px; }
+.preview-header span { font-size: 12px; color: #868e96; }
+.preview-table-wrapper { overflow-x: auto; max-height: 400px; overflow-y: auto; }
+.preview-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.preview-table th { background: #f8f9fa; padding: 8px; text-align: left; border-bottom: 2px solid #dee2e6; font-weight: 600; white-space: nowrap; position: sticky; top: 0; }
+.preview-table td { padding: 7px 8px; border-bottom: 1px solid #e9ecef; white-space: nowrap; }
+.preview-table tr:hover td { background: #f8f9fa; }

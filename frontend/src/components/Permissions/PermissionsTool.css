@@ -1,0 +1,39 @@
+.perms-container { max-width: 1000px; }
+.perms-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.perms-header h2 { margin: 0 0 4px; }
+.perms-header p { margin: 0; color: #868e96; font-size: 13px; }
+.btn-back { padding: 8px 14px; background: #f1f3f5; border: 1px solid #dee2e6; border-radius: 8px; cursor: pointer; }
+.btn-primary { padding: 9px 18px; background: var(--color-primary,#3b5bdb); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; }
+.perms-summary { display: flex; gap: 12px; margin-bottom: 24px; }
+.perm-stat { flex: 1; background: #fff; border: 1px solid #dee2e6; border-radius: 10px; padding: 16px; text-align: center; }
+.perm-stat-val { font-size: 28px; font-weight: 700; color: var(--color-primary,#3b5bdb); }
+.perms-section { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 20px; }
+.perms-section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.perms-section-header h3 { margin: 0; }
+.perms-empty { color: #868e96; text-align: center; padding: 30px; }
+.roles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap: 14px; }
+.role-card { background: #f8f9fa; border-radius: 10px; padding: 16px; border-left: 4px solid #3b5bdb; }
+.role-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.role-badge { padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 12px; }
+.system-badge { font-size: 10px; background: #ffd43b; color: #7d5800; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+.role-perm-count { font-size: 11px; color: #868e96; margin-bottom: 10px; }
+.role-actions { display: flex; gap: 8px; }
+.btn-edit { padding: 5px 12px; background: #e7f5ff; color: #1971c2; border: 1px solid #74c0fc; border-radius: 5px; cursor: pointer; font-size: 12px; }
+.btn-edit:disabled, .btn-del:disabled { opacity: 0.3; cursor: not-allowed; }
+.btn-del { padding: 5px 12px; background: #fff5f5; color: #c92a2a; border: 1px solid #ffc9c9; border-radius: 5px; cursor: pointer; font-size: 12px; }
+.role-form { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 24px; }
+.role-form h3 { margin: 0 0 20px; }
+.form-field { margin-bottom: 14px; }
+.form-field label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #495057; margin-bottom: 5px; }
+.form-field input, .form-field select { width: 100%; padding: 8px 12px; border: 1px solid #dee2e6; border-radius: 6px; font-size: 14px; box-sizing: border-box; }
+.form-field input[type="color"] { padding: 2px; height: 36px; cursor: pointer; }
+.form-row { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; }
+.perm-editor { margin: 20px 0; border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; }
+.perm-editor h4 { margin: 0; padding: 12px 16px; background: #f1f3f5; font-size: 13px; border-bottom: 1px solid #dee2e6; }
+.perm-category { border-bottom: 1px solid #f1f3f5; }
+.perm-cat-header { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; background: #f8f9fa; }
+.perm-cat-name { font-size: 10px; font-weight: 700; color: #495057; letter-spacing: 0.5px; }
+.btn-all, .btn-none { padding: 2px 8px; border-radius: 4px; border: 1px solid #dee2e6; font-size: 11px; cursor: pointer; margin-left: 4px; background: #fff; }
+.perm-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 4px; padding: 8px 16px; }
+.perm-item { display: flex; align-items: center; gap: 6px; font-size: 12px; cursor: pointer; padding: 3px 0; }
+.perm-item input { width: 14px; height: 14px; }

@@ -1,0 +1,39 @@
+.cs-container { max-width: 900px; }
+.cs-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.cs-header h2 { margin: 0 0 4px; }
+.cs-header p { margin: 0; color: #868e96; font-size: 13px; }
+.btn-primary { padding: 9px 18px; background: var(--color-primary,#3b5bdb); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+.btn-back { padding: 8px 14px; background: #f1f3f5; border: 1px solid #dee2e6; border-radius: 8px; cursor: pointer; }
+.cs-empty { text-align: center; padding: 60px; color: #868e96; }
+.cs-empty-ico { font-size: 48px; margin-bottom: 12px; }
+.cs-empty h3 { color: #212529; }
+.cs-list { display: flex; flex-direction: column; gap: 12px; }
+.cs-card { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 20px; }
+.cs-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.cs-name { font-weight: 700; font-size: 15px; }
+.cs-token { font-size: 11px; color: #868e96; font-family: monospace; margin-top: 3px; }
+.cs-perm-badge { font-size: 12px; font-weight: 700; background: #e7f5ff; color: #1971c2; padding: 4px 10px; border-radius: 6px; }
+.cs-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: #495057; margin-bottom: 10px; }
+.cs-active { color: #2f9e44; }
+.cs-inactive { color: #c92a2a; }
+.cs-platforms { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+.cs-plat { font-size: 11px; background: #f1f3f5; padding: 2px 8px; border-radius: 4px; text-transform: capitalize; }
+.cs-actions { display: flex; gap: 8px; }
+.btn-copy { padding: 6px 12px; background: #e7f5ff; color: #1971c2; border: 1px solid #74c0fc; border-radius: 6px; cursor: pointer; font-size: 12px; }
+.btn-preview { padding: 6px 12px; background: #f8f9fa; color: #212529; border: 1px solid #dee2e6; border-radius: 6px; cursor: pointer; font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; }
+.btn-del-cs { padding: 6px 12px; background: #fff5f5; color: #c92a2a; border: 1px solid #ffc9c9; border-radius: 6px; cursor: pointer; font-size: 12px; }
+.cs-form { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 24px; max-width: 600px; }
+.cs-form h3 { margin: 0 0 20px; }
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #495057; margin-bottom: 6px; }
+.form-field input[type="text"] { width: 100%; padding: 8px 12px; border: 1px solid #dee2e6; border-radius: 6px; font-size: 14px; box-sizing: border-box; }
+.perm-options { display: flex; gap: 10px; }
+.perm-option { flex: 1; border: 2px solid #dee2e6; border-radius: 8px; padding: 12px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; }
+.perm-option.selected { border-color: var(--color-primary,#3b5bdb); background: #e7f5ff; }
+.perm-option input { display: none; }
+.perm-option span { font-weight: 700; font-size: 13px; }
+.perm-option small { font-size: 11px; color: #868e96; }
+.plat-checks { display: flex; flex-wrap: wrap; gap: 10px; }
+.plat-check { display: flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer; }
+.form-toggles { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.toggle-label { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }

@@ -1,0 +1,33 @@
+.bm-container { max-width: 900px; }
+.bm-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+.bm-header h2 { margin: 0 0 4px; }
+.bm-header p { margin: 0; color: #868e96; font-size: 13px; }
+.bm-controls { display: flex; gap: 16px; margin-bottom: 24px; }
+.form-field label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: #495057; margin-bottom: 5px; }
+.form-field select { padding: 8px 12px; border: 1px solid #dee2e6; border-radius: 6px; font-size: 14px; min-width: 150px; }
+.bm-loading { text-align: center; padding: 40px; color: #868e96; }
+.bm-scorecard { display: flex; gap: 24px; background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 24px; margin-bottom: 20px; align-items: flex-start; flex-wrap: wrap; }
+.bm-score-circle { width: 100px; height: 100px; border-radius: 50%; border: 6px solid #3b5bdb; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0; }
+.bm-score-val { font-size: 28px; font-weight: 800; }
+.bm-score-grade { font-size: 16px; font-weight: 700; }
+.bm-scorecard-details { flex: 1; }
+.bm-scorecard-details h3 { margin: 0 0 16px; }
+.bm-categories { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.bm-cat { display: flex; align-items: center; gap: 10px; }
+.bm-cat-label { width: 140px; font-size: 12px; color: #495057; text-transform: capitalize; flex-shrink: 0; }
+.bm-cat-bar-wrap { flex: 1; height: 8px; background: #e9ecef; border-radius: 4px; overflow: hidden; }
+.bm-cat-bar { height: 100%; border-radius: 4px; transition: width 0.5s; }
+.bm-cat-score { width: 30px; text-align: right; font-size: 12px; font-weight: 700; color: #495057; }
+.bm-recs { display: flex; flex-direction: column; gap: 6px; }
+.bm-rec { font-size: 12px; color: #495057; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; }
+.bm-metric-card { background: #fff; border: 1px solid #dee2e6; border-radius: 12px; padding: 20px; margin-bottom: 12px; }
+.bm-metric-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.bm-metric-header h4 { margin: 0; font-size: 15px; }
+.bm-trend { font-size: 12px; color: #868e96; }
+.bm-bars { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+.bm-bar-row { display: flex; align-items: center; gap: 12px; }
+.bm-bar-label { width: 130px; font-size: 12px; color: #495057; flex-shrink: 0; }
+.bm-bar-track { flex: 1; height: 12px; background: #f1f3f5; border-radius: 6px; overflow: hidden; }
+.bm-bar-fill { height: 100%; border-radius: 6px; transition: width 0.6s ease; }
+.bm-bar-val { width: 40px; text-align: right; font-size: 12px; font-weight: 700; color: #212529; }
+.bm-percentile { font-size: 12px; color: #495057; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; }

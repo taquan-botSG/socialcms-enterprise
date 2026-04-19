@@ -1,0 +1,55 @@
+.competitors-tool { padding: 0; }
+.comp-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.competitors-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+
+.competitor-card {
+  background: white; border: 1.5px solid #dee2e6; border-radius: 10px;
+  padding: 16px; transition: border-color 0.15s;
+}
+.competitor-card:hover { border-color: #adb5bd; }
+.comp-header { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+.comp-avatar {
+  width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, #3b5bdb, #4dabf7);
+  color: white; display: flex; align-items: center; justify-content: center;
+  font-size: 16px; font-weight: 700; flex-shrink: 0;
+}
+.comp-info { flex: 1; }
+.comp-info h4 { margin: 0 0 3px; font-size: 14px; font-weight: 600; }
+.comp-handle { font-size: 12px; color: #868e96; display: block; }
+.comp-platform { font-size: 11px; color: #495057; margin-top: 3px; display: block; }
+.comp-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+.comp-metric { text-align: center; }
+.comp-metric-value { font-size: 13px; font-weight: 700; display: block; }
+.comp-metric-label { font-size: 10px; color: #868e96; }
+.comp-content-types { display: flex; flex-wrap: wrap; gap: 5px; }
+.content-type-tag { background: #f1f3f5; color: #495057; padding: 2px 8px; border-radius: 10px; font-size: 11px; }
+
+/* Add form */
+.add-comp-form {
+  background: #f8f9fa; border-radius: 10px; padding: 16px; margin-bottom: 16px;
+}
+.add-comp-form .form-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; }
+.add-comp-actions { display: flex; gap: 8px; justify-content: flex-end; }
+
+/* Comparison */
+.comparison-view h4 { margin: 0 0 16px; font-size: 15px; font-weight: 600; }
+.comparison-table-wrapper { overflow-x: auto; }
+.comparison-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.comparison-table th { background: #f8f9fa; padding: 10px; text-align: left; border-bottom: 2px solid #dee2e6; font-weight: 600; }
+.comparison-table td { padding: 10px; border-bottom: 1px solid #e9ecef; }
+.comparison-table .you-row td { background: #e7f5ff; font-weight: 500; }
+.you-badge { background: #3b5bdb; color: white; padding: 1px 6px; border-radius: 8px; font-size: 10px; margin-left: 6px; }
+.comp-handle-small { font-size: 11px; color: #868e96; }
+
+/* Trends */
+.trends-panel { display: flex; flex-direction: column; gap: 16px; }
+.comp-selector { display: flex; flex-wrap: wrap; gap: 8px; }
+.engagement-trend-comp { background: #f8f9fa; border-radius: 10px; padding: 16px; }
+.engagement-trend-comp h5 { margin: 0 0 12px; font-size: 14px; font-weight: 600; }
+.mini-chart.tall { height: 120px; }
+.mini-bar.blue { background: #339af0; }
+
+.bar-row { display: flex; align-items: center; gap: 8px; }
+.bar-track { flex: 1; height: 8px; background: #e9ecef; border-radius: 4px; overflow: hidden; min-width: 60px; }
+.bar-fill { height: 100%; background: #339af0; border-radius: 4px; transition: width 0.5s; }
+.bar-fill--green { background: #51cf66; }

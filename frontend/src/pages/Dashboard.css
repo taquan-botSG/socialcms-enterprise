@@ -1,0 +1,44 @@
+.dashboard { min-height: 100vh; background: var(--color-bg); }
+
+.dashboard__main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--topnav-height);
+  min-height: calc(100vh - var(--topnav-height));
+  padding: 24px;
+}
+
+.dashboard__content {
+  max-width: 1200px;
+}
+
+/* Mobile drawer overlay */
+.sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .dashboard__main {
+    margin-left: 0;
+    padding: 16px;
+    padding-bottom: calc(var(--bottom-nav-height) + 16px);
+  }
+
+  .dashboard__content {
+    max-width: 100%;
+  }
+
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 85;
+    animation: fadeIn 0.2s ease;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .dashboard__main {
+    padding: 16px;
+  }
+}
